@@ -862,7 +862,7 @@
             "section": {
               "header": "The Base Mesh",
               "content": [
-                "I used gen AI to create a goblin base model reference sheet (Image 1) and followed the [url]vivini^^../../vivini/Characters/Struggling to make fake 3D muscles pt I[/url] (torso, arms, and legs), [url]Markus Art^^../../Markus Art/Characters/Zombie[/url] (hips, connecting legs to the body) and [url]TomGrave3D^^../Low Poly Female Mesh from Scratch[/url] (head) tutorials to create the mesh (Image 2).",
+                "I used gen AI to create a goblin base model reference sheet (Image 1) and followed the [url]vivini^^../../../vivini/Characters/Struggling to make fake 3D muscles pt I[/url] (torso, arms, and legs), [url]Markus Art^^../../../Markus Art/Characters/Zombie[/url] (hips, connecting legs to the body) and [url]TomGrave3D^^../Low Poly Female Mesh from Scratch[/url] (head) tutorials to create the mesh (Image 2).",
                 {
                   "image": []
                 }
