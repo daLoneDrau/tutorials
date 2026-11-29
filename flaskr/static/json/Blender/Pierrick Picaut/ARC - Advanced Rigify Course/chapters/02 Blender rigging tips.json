@@ -4,7 +4,8 @@
     {
       "02_01 Useful shortcuts": {
         "tags": [
-          "tips", "shortcuts"
+          "tips",
+          "shortcuts"
         ],
         "key_concepts": [
           "Keyboard shortcuts to remember:",
@@ -91,7 +92,8 @@
     {
       "02_02_Quick favorites": {
         "tags": [
-          "tips", "quick favorites"
+          "tips",
+          "quick favorites"
         ],
         "key_concepts": [
           "When you often use the same operator and it doesn’t have a shortcut, it’s good to add it to your quick favorites",
@@ -101,7 +103,20 @@
               "content": [
                 "There are actually two rigs that we work with in Rigify: the metarig and the control rig. The metarig generates the control that we use to puppet the mesh. Each time we want to update the mechanism on the control rig, we will have to regenerate it through the metarig. We will have to do this many times, and since there is no keyboard shortcut it would be good to make this a quick favorite. With the metarig selected, open [k]Data Properties > Rigify[/k] (Image 1). [k]RMB[/k] the button to add it to [k]Quick Favorites[/k] (Image 2). Now, if you press [k]Q[/k] you will see the [k]Generate Rig[/k] option (Image 3). The operator is mode sensitive. If you add it in [k]Edit Mode[/k] it won't be available in [k]Object Mode[/k] or [k]Pose Mode[/k], so you will need to repeat the process there.",
                 {
-                  "image": []
+                  "image": [
+                    {
+                      "src": "Blender/Pierrick Picaut/ARC - Advanced Rigify Course/02_02_Quick favorites/0202-01.jpg",
+                      "caption": "Image 1 - Selecting the metarig and opening Data Properties > Rigify"
+                    },
+                    {
+                      "src": "Blender/Pierrick Picaut/ARC - Advanced Rigify Course/02_02_Quick favorites/0202-02.jpg",
+                      "caption": "Image 2 - Pressing RMB on the button to add it to Quick Favorites"
+                    },
+                    {
+                      "src": "Blender/Pierrick Picaut/ARC - Advanced Rigify Course/02_02_Quick favorites/0202-03.jpg",
+                      "caption": "Image 3 - Pressing Q to see the Generate Rig option"
+                    }
+                  ]
                 }
               ]
             }
@@ -112,53 +127,12 @@
               "content": [
                 "As you are skinning your mesh, you will spend a lot of time enabling/disabling bones. We can toggle this through the [k]Viewport Overlays > Bones[/k] option (Image 4). Add this to [k]Quick Favorites[/k] as well.",
                 {
-                  "image": []
-                }
-              ]
-            }
-          },
-          {
-            "section": {
-              "header": "Local Mode",
-              "content": [
-                "You can isolate the object you are working on in [k]Local Mode[/k]. Only the selected objects are shown and only in the current editor.",
-                [
-                  "[k]/[/k] : toggle local mode"
-                ],
-                {
-                  "image": []
-                }
-              ]
-            }
-          },
-          {
-            "section": {
-              "header": "Outliner",
-              "content": [
-                "The [k]Outliner[/k] is very helpful with enabling the selection and visibility restriction filters.",
-                [
-                  "[k]LMB[/k] : toggle restriction",
-                  "[k]Shift-LMB[/k] : toggle restriction inside collection or to children",
-                  "[k]CTRK-LMB[/k] : isolate"
-                ],
-                {
-                  "image": []
-                }
-              ]
-            }
-          },
-          {
-            "section": {
-              "header": "Box Selection",
-              "content": [
-                "Box selection, works in any editor and any mode. It is additive, so it will add more to the current selection each time it is used. Holding [k]Shift-LMB[/k] will make it a focus selection, only selecting items that fall into the current selection.",
-                [
-                  "[k]B[/k] : toggle restriction",
-                  "[k]Shift-LMB[/k] : focus selection",
-                  "[k]CTRK-LMB[/k] : isolate"
-                ],
-                {
-                  "image": []
+                  "image": [
+                    {
+                      "src": "Blender/Pierrick Picaut/ARC - Advanced Rigify Course/02_02_Quick favorites/0202-04.jpg",
+                      "caption": "Image 4 - Toggling this through the Viewport Overlays > Bones option"
+                    }
+                  ]
                 }
               ]
             }

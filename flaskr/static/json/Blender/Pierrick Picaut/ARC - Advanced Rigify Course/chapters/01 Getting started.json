@@ -30,7 +30,7 @@
             "section": {
               "header": "Installing Rigify",
               "content": [
-                "Go to [k]Edit > Prefences[/k] (Image 1) and then [k]Add-Ons[/k] (Image 2). Rigify is installed by default in Blender, search for 'rigify' and then enable it (Image 3). You should also review the [url]Rigify Documentation^^https://docs.blender.org/manual/en/5.2/addons/rigify/[/url].",
+                "Go to [k]Edit > Preferences[/k] (Image 1) and then [k]Add-Ons[/k] (Image 2). Rigify is installed by default in Blender, search for 'rigify' and then enable it (Image 3). You should also review the [url]Rigify Documentation^^https://docs.blender.org/manual/en/5.2/addons/rigify/[/url].",
                 {
                   "image": [
                     {
@@ -54,7 +54,7 @@
             "section": {
               "header": "Interface",
               "content": [
-                "Go to [k]Prefences > Interface[/k] and search for and enable [k]Developer Extras[/k] (Image 4) and [k]Python Tooltips[/k] (Image 5).",
+                "Go to [k]Preferences > Interface[/k] and search for and enable [k]Developer Extras[/k] (Image 4) and [k]Python Tooltips[/k] (Image 5).",
                 {
                   "image": [
                     {
@@ -74,7 +74,7 @@
             "section": {
               "header": "Icon Viewer",
               "content": [
-                "Go to [k]Prefences > Get Extensions[/k] and search for and install 'icon viewer' (Image 6). This allows you to see the name of each icon in Blender.",
+                "Go to [k]Preferences > Get Extensions[/k] and search for and install 'icon viewer' (Image 6). This allows you to see the name of each icon in Blender.",
                 {
                   "image": [
                     {
