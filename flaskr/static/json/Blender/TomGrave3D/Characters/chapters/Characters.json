@@ -848,6 +848,150 @@
           }
         ]
       }
+    },
+    {
+      "Texturing a Low Poly Goblin": {
+        "tags": [
+          "texture",
+          "texturing",
+          "cel shade"
+        ],
+        "key_concepts": [
+          "[url]Creating a Low Poly Goblin in Blender (Timelapse)^^https://www.youtube.com/watch?v=FWpa14P6zgU[/url]",
+          {
+            "section": {
+              "header": "The Base Mesh",
+              "content": [
+                "I used gen AI to create a goblin base model reference sheet (Image 1) and followed the [url]vivini^^../../vivini/Characters/Struggling to make fake 3D muscles pt I[/url] (torso, arms, and legs), [url]Markus Art^^../../Markus Art/Characters/Zombie[/url] (hips, connecting legs to the body) and [url]TomGrave3D^^../Low Poly Female Mesh from Scratch[/url] (head) tutorials to create the mesh (Image 2).",
+                {
+                  "image": []
+                }
+              ]
+            }
+          },
+          {
+            "section": {
+              "header": "UV Unwrapping",
+              "content": [
+                "We're going to start by giving the model a grid texture, and we can do this without going to the [k]Shading Workspace[/k]. Open the [k]Material Properties[/k] tab and assign the default material (Image 3). Set [k]Surface > Surface > Emission[/k] (Image 4) and [k]Surface > Color > Image Texture[/k] (Image 5). Create a new [k]Blank[/k] texture for the image and name it 'goblin_base' (Image 6). You should see this change on the model (Image 7).",
+                {
+                  "image": []
+                },
+                "[k]Numpad1[/k] into Front View and go aorund the outside of the face selecting edges and [k]LMB,M[/k] to mark them as seams (Image 8). Mark seams for the inside of the ear (Image 9) and around the outside (Image 10). Mark off the top and bottom of the neck (Image 11). Continue going around the shoulder (Image 12) and the wrist (Image 13).",
+                {
+                  "image": []
+                },
+                {
+                  "section": {
+                    "header": "The Hand",
+                    "content": [
+                      "Mark seams for the top of the hand (Image 14), bottom of the hand (Image 15), and inside the palm (Image 16).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "The Upper Body",
+                    "content": [
+                      "Add a seam along the inside of the arm (Image 17). Add two more at the top and bottom of the hips (Image 18).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "The Legs and Feet",
+                    "content": [
+                      "Add a seam around the ankle (Image 19). Add another one along the bottom of the foot (Image 20). Add a final seam along the instep (Image 21). Just watch to make sure it doesn't go around the bottom of the foot; if it does then clear the seams (Image 22).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "The Unwrap",
+                    "content": [
+                      "In the [k]UV Editing[/k] workspace select all faces and choose an unwrap method (Image 23).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "section": {
+              "header": "Painting the Mesh",
+              "content": [
+                {
+                  "section": {
+                    "header": "Base Color",
+                    "content": [
+                      "Go into the [k]Texture Paint[/k] workspace to review your mesh (Image 24). [k]Shift-X[/k] to select the base color from the reference image (Image 25). Change the brush to [k]Fill[/k] and assign the basic color (Image 26).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "Underpants",
+                    "content": [
+                      "Go into the [k]Texture Paint[/k] workspace to review your mesh (Image 24). [k]Shift-X[/k] to select the base color from the reference image (Image 25). Change the brush to [k]Fill[/k] and assign the basic color (Image 26). [k]Shift-X[/k] the brown color for the goblin's underpants (or loincloth) and change back to the [k]Brush[/k] (Image 27). Zoom in on the underpants area, and set [k]Viewport Shading > Wireframe[/k] with [k]X-Ray[/k] disabled (Image 28). Before we begin, use [k]F[/k] to adjust the size of the brush (Image 29). You can also disable the [k]Realtime[/k] display for the [k]Mirror Modifier[/k] if you have one applied to only paint half the mesh (Image 30). Paint those underpants (Image 31). At this point, it would be good to add a third viewport so you can see how the model looks at game size (I chose 128x128) (Image 32).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "Render Preview",
+                    "content": [
+                      "Follow the directions at [url]Render Setup^^../../../Blender%20Lessons/Textures/Render%20Setup[/url].",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "Underpants Continued",
+                    "content": [
+                      "Sample the black color from the reference image and draw the border around the underpants (Image 33).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                },
+                {
+                  "section": {
+                    "header": "Finishing the Base",
+                    "content": [
+                      "Draw the eyes and eyebrows (Image 34). Finish the face with the mouth and fangs (Image 35).",
+                      {
+                        "image": []
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }
