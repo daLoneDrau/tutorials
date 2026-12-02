@@ -1551,7 +1551,17 @@
                 {
                   "image": []
                 },
-                "[b]Go back and pose your model, bone by bone looking for distortions and clean up the weight accordingly[/b]."
+                "[b]Go back and pose your model, bone by bone looking for distortions and clean up the weight accordingly[/b]. As a beginner, it is easier to rig a skinny character vs a fat or muscular character. The thicker the joint the harder it is to skin.",
+                [
+                  "Take your time, skinning is a long process",
+                  "Work on small areas with a low strength brush",
+                  "Check how your mesh reacts when addign weight to one group or another and ask yourself what bone the vertex should follow",
+                  "Paint areas where you feel the surface needs elasticity. Do not paint areas that should be stiff",
+                  "Non-deforming areas should be influenced by only one bone",
+                  "Use the Blur Brush once you have a decent deformation to make it even smoother. Don't use the Smooth Brush as a savior",
+                  "Thin characters are easier to skin",
+                  "Advanced skinning techniques like corrective bones and shapekeys can be used to improve deformation (later in the course)"
+                ]
               ]
             }
           }
@@ -1570,9 +1580,25 @@
             "section": {
               "header": "Painting the shoulders",
               "content": [
-                "We haven't assigned any weight to our shoulders bones yet. These bones control the arms; create an animation for rotating the shoulders (Image 1).",
+                "We haven't assigned any weight to our shoulders bones yet. If we check out our collection, we have a second object that includes our arms and legs (Image 1). We created that when we separated the arms and legs from the body. When we move the shoulders it's important not to lose the connection to the armpits (Image 2). That means we'll need the shoulder bones to have full influence over this contacting area. Select the armature and then our torso and [k]CTRL-Tab[/k] to switch to [k]Weight Paint Mode[/k] (Image 3) and then [k]/[/k] for [k]Local Mode[/k] (Image 4). [k]Alt-LMB[/k] the shoulder bone to make sure it is the selected bone to see what influence it has (Image 5). We will use [k]/[/k] to go back and forth from [k]Local Mode[/k] to see the results of our changes (Image 6) and we can also use [k]CTRL-Space[/k] to maximize the 3D Viewport (Image 7). If we look at the armpit, we will want to give full influence over the three loops inside the connection and then reduce influence as we get closer to the chest (Image 8).",
                 {
                   "image": []
+                },
+                "[k]/[/k] back into [k]Local Mode[/k], set [k]Brush Settings > Strength[/k] to 1.0 and paint one of the inner vertices (Image 9). If we forgot to clear our test rotation, [k]Alt-R[/k] (Image 10). Paint the three inner rings with full influence (Image 11). If the bones are getting in your way, go to the [k]Viewport Overlays > Objects > Bones[/k] and [k]RMB[/k] on it to make it a [k]Quick Favorite[/k] so you can enable and disable it easily (Image 12). Reduce the [k]Brush Settings > Strength[/k] to 0.7 and paint the next ring (Image 13). Reduce the [k]Strength[/k] again to 0.3 and paint the next ring; make sure to avoid the vertices that connect the ring to a hard surface on the chest and back plates (Image 14).",
+                {
+                  "image": []
+                },
+                "[k]Shift-Alt-Z[/k] to turn off the [k]Viewport Overlays[/k] and then [k]R[/k] the bone to make sure the deformation looks alright from different angles (Image 15). [k]/[/k] out of [k]Local Mode[/k] to see how the movement looks with the arm geometry (Image 16).",
+                {
+                  "image": []
+                },
+                {
+                  "section": {
+                    "header": "Trapezii",
+                    "content": [
+                      "Now we have to work on adding influence for the shoulders to the trapezius muscles. Rotate the shoulder bone back up so you can see the effect on the shoulder joint where the trapezius is not influenced (Image 17). We will go slowly; set [k]Brush Settings > Strength[/k] to 0.1 and slowly start adding influence to the vertices you want to see move up with the shoulder (Image 18)."
+                    ]
+                  }
                 }
               ]
             }
